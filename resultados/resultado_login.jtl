@@ -1,0 +1,315 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1797122240771,1640,HTTP Request,400,Bad Request,Thread Group 1-5,text,false,"The operation lasted too long: It took 1,640 milliseconds, but should not have lasted longer than 1,500 milliseconds.",1947,266,13,13,https://fakestoreapi.com/auth/login,1637,0,572
+1797122240571,1900,HTTP Request,201,Created,Thread Group 1-4,text,false,"The operation lasted too long: It took 1,900 milliseconds, but should not have lasted longer than 1,500 milliseconds.",803,264,12,12,https://fakestoreapi.com/auth/login,1900,0,774
+1797122240373,2110,HTTP Request,201,Created,Thread Group 1-3,text,false,"The operation lasted too long: It took 2,110 milliseconds, but should not have lasted longer than 1,500 milliseconds.",797,263,11,11,https://fakestoreapi.com/auth/login,2110,0,970
+1797122240076,2438,HTTP Request,201,Created,Thread Group 1-1,text,false,"The operation lasted too long: It took 2,438 milliseconds, but should not have lasted longer than 1,500 milliseconds.",802,263,10,10,https://fakestoreapi.com/auth/login,2437,0,1266
+1797122240176,2362,HTTP Request,201,Created,Thread Group 1-2,text,false,"The operation lasted too long: It took 2,362 milliseconds, but should not have lasted longer than 1,500 milliseconds.",798,269,9,9,https://fakestoreapi.com/auth/login,2362,0,1169
+1797122241171,1485,HTTP Request,201,Created,Thread Group 1-7,text,false,"Test failed: code expected to equal /
+
+****** received  : 20[[[1]]]
+
+****** comparison: 20[[[0]]]
+
+/",806,269,9,9,https://fakestoreapi.com/auth/login,1485,0,310
+1797122241974,785,HTTP Request,201,Created,Thread Group 1-11,text,false,"Test failed: code expected to equal /
+
+****** received  : 20[[[1]]]
+
+****** comparison: 20[[[0]]]
+
+/",792,263,8,8,https://fakestoreapi.com/auth/login,785,0,314
+1797122241370,1426,HTTP Request,201,Created,Thread Group 1-8,text,false,"Test failed: code expected to equal /
+
+****** received  : 20[[[1]]]
+
+****** comparison: 20[[[0]]]
+
+/",799,263,8,8,https://fakestoreapi.com/auth/login,1426,0,299
+1797122242171,774,HTTP Request,201,Created,Thread Group 1-12,text,false,"Test failed: code expected to equal /
+
+****** received  : 20[[[1]]]
+
+****** comparison: 20[[[0]]]
+
+/",800,269,7,7,https://fakestoreapi.com/auth/login,774,0,304
+1797122241772,1219,HTTP Request,400,Bad Request,Thread Group 1-10,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]00
+
+****** comparison: [[[2]]]00
+
+/",1949,266,7,7,https://fakestoreapi.com/auth/login,1218,0,854
+1797122240974,2025,HTTP Request,201,Created,Thread Group 1-6,text,false,"The operation lasted too long: It took 2,025 milliseconds, but should not have lasted longer than 1,500 milliseconds.",794,263,6,6,https://fakestoreapi.com/auth/login,2025,0,901
+1797122241572,1429,HTTP Request,201,Created,Thread Group 1-9,text,false,"Test failed: code expected to equal /
+
+****** received  : 20[[[1]]]
+
+****** comparison: 20[[[0]]]
+
+/",795,264,6,6,https://fakestoreapi.com/auth/login,1428,0,297
+1797122242370,762,HTTP Request,201,Created,Thread Group 1-13,text,false,"Test failed: code expected to equal /
+
+****** received  : 20[[[1]]]
+
+****** comparison: 20[[[0]]]
+
+/",793,263,4,4,https://fakestoreapi.com/auth/login,762,0,296
+1797122242969,772,HTTP Request,201,Created,Thread Group 1-16,text,false,"Test failed: code expected to equal /
+
+****** received  : 20[[[1]]]
+
+****** comparison: 20[[[0]]]
+
+/",794,263,6,6,https://fakestoreapi.com/auth/login,772,0,301
+1797122242570,1314,HTTP Request,201,Created,Thread Group 1-14,text,false,"Test failed: code expected to equal /
+
+****** received  : 20[[[1]]]
+
+****** comparison: 20[[[0]]]
+
+/",799,264,6,6,https://fakestoreapi.com/auth/login,1314,0,858
+1797122242769,1251,HTTP Request,400,Bad Request,Thread Group 1-15,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]00
+
+****** comparison: [[[2]]]00
+
+/",1951,266,6,6,https://fakestoreapi.com/auth/login,1250,0,885
+1797122243365,795,HTTP Request,201,Created,Thread Group 1-18,text,false,"Test failed: code expected to equal /
+
+****** received  : 20[[[1]]]
+
+****** comparison: 20[[[0]]]
+
+/",795,263,5,5,https://fakestoreapi.com/auth/login,795,0,321
+1797122243565,754,HTTP Request,201,Created,Thread Group 1-19,text,false,"Test failed: code expected to equal /
+
+****** received  : 20[[[1]]]
+
+****** comparison: 20[[[0]]]
+
+/",791,264,5,5,https://fakestoreapi.com/auth/login,754,0,294
+1797122243765,681,HTTP Request,400,Bad Request,Thread Group 1-20,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]00
+
+****** comparison: [[[2]]]00
+
+/",1947,266,5,5,https://fakestoreapi.com/auth/login,681,0,318
+1797122243168,1405,HTTP Request,201,Created,Thread Group 1-17,text,false,"Test failed: code expected to equal /
+
+****** received  : 20[[[1]]]
+
+****** comparison: 20[[[0]]]
+
+/",802,269,5,5,https://fakestoreapi.com/auth/login,1405,0,937
+1797122243982,779,HTTP Request,201,Created,Thread Group 1-21,text,false,"Test failed: code expected to equal /
+
+****** received  : 20[[[1]]]
+
+****** comparison: 20[[[0]]]
+
+/",800,263,4,4,https://fakestoreapi.com/auth/login,779,0,322
+1797122244172,797,HTTP Request,201,Created,Thread Group 1-22,text,false,"Test failed: code expected to equal /
+
+****** received  : 20[[[1]]]
+
+****** comparison: 20[[[0]]]
+
+/",802,269,5,5,https://fakestoreapi.com/auth/login,797,0,317
+1797122244371,795,HTTP Request,201,Created,Thread Group 1-23,text,false,"Test failed: code expected to equal /
+
+****** received  : 20[[[1]]]
+
+****** comparison: 20[[[0]]]
+
+/",791,263,5,5,https://fakestoreapi.com/auth/login,795,0,318
+1797122244561,782,HTTP Request,201,Created,Thread Group 1-24,text,false,"Test failed: code expected to equal /
+
+****** received  : 20[[[1]]]
+
+****** comparison: 20[[[0]]]
+
+/",801,264,4,4,https://fakestoreapi.com/auth/login,781,0,316
+1797122244768,690,HTTP Request,400,Bad Request,Thread Group 1-25,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]00
+
+****** comparison: [[[2]]]00
+
+/",1963,266,4,4,https://fakestoreapi.com/auth/login,689,0,323
+1797122244965,828,HTTP Request,201,Created,Thread Group 1-26,text,false,"Test failed: code expected to equal /
+
+****** received  : 20[[[1]]]
+
+****** comparison: 20[[[0]]]
+
+/",798,263,5,5,https://fakestoreapi.com/auth/login,828,0,351
+1797122245163,819,HTTP Request,201,Created,Thread Group 1-27,text,false,"Test failed: code expected to equal /
+
+****** received  : 20[[[1]]]
+
+****** comparison: 20[[[0]]]
+
+/",802,269,5,5,https://fakestoreapi.com/auth/login,819,0,339
+1797122245361,839,HTTP Request,201,Created,Thread Group 1-28,text,false,"Test failed: code expected to equal /
+
+****** received  : 20[[[1]]]
+
+****** comparison: 20[[[0]]]
+
+/",799,263,5,5,https://fakestoreapi.com/auth/login,839,0,351
+1797122245573,783,HTTP Request,201,Created,Thread Group 1-29,text,false,"Test failed: code expected to equal /
+
+****** received  : 20[[[1]]]
+
+****** comparison: 20[[[0]]]
+
+/",795,264,4,4,https://fakestoreapi.com/auth/login,783,0,316
+1797122245775,694,HTTP Request,400,Bad Request,Thread Group 1-30,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]00
+
+****** comparison: [[[2]]]00
+
+/",1955,266,4,4,https://fakestoreapi.com/auth/login,693,0,321
+1797122246372,792,HTTP Request,201,Created,Thread Group 1-33,text,false,"Test failed: code expected to equal /
+
+****** received  : 20[[[1]]]
+
+****** comparison: 20[[[0]]]
+
+/",793,263,6,6,https://fakestoreapi.com/auth/login,792,0,327
+1797122245953,1318,HTTP Request,201,Created,Thread Group 1-31,text,false,"Test failed: code expected to equal /
+
+****** received  : 20[[[1]]]
+
+****** comparison: 20[[[0]]]
+
+/",800,263,6,6,https://fakestoreapi.com/auth/login,1318,0,859
+1797122246161,1323,HTTP Request,201,Created,Thread Group 1-32,text,false,"Test failed: code expected to equal /
+
+****** received  : 20[[[1]]]
+
+****** comparison: 20[[[0]]]
+
+/",804,269,6,6,https://fakestoreapi.com/auth/login,1323,0,866
+1797122246973,784,HTTP Request,201,Created,Thread Group 1-36,text,false,"Test failed: code expected to equal /
+
+****** received  : 20[[[1]]]
+
+****** comparison: 20[[[0]]]
+
+/",798,263,6,6,https://fakestoreapi.com/auth/login,783,0,323
+1797122246563,1330,HTTP Request,201,Created,Thread Group 1-34,text,false,"Test failed: code expected to equal /
+
+****** received  : 20[[[1]]]
+
+****** comparison: 20[[[0]]]
+
+/",789,264,6,6,https://fakestoreapi.com/auth/login,1330,0,870
+1797122247170,790,HTTP Request,201,Created,Thread Group 1-37,text,false,"Test failed: code expected to equal /
+
+****** received  : 20[[[1]]]
+
+****** comparison: 20[[[0]]]
+
+/",802,269,6,6,https://fakestoreapi.com/auth/login,790,0,324
+1797122246773,1222,HTTP Request,400,Bad Request,Thread Group 1-35,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]00
+
+****** comparison: [[[2]]]00
+
+/",1953,266,5,5,https://fakestoreapi.com/auth/login,1222,0,856
+1797122247559,790,HTTP Request,201,Created,Thread Group 1-39,text,false,"Test failed: code expected to equal /
+
+****** received  : 20[[[1]]]
+
+****** comparison: 20[[[0]]]
+
+/",793,264,5,5,https://fakestoreapi.com/auth/login,790,0,327
+1797122247362,1325,HTTP Request,201,Created,Thread Group 1-38,text,false,"Test failed: code expected to equal /
+
+****** received  : 20[[[1]]]
+
+****** comparison: 20[[[0]]]
+
+/",799,263,6,6,https://fakestoreapi.com/auth/login,1325,0,853
+1797122247963,805,HTTP Request,201,Created,Thread Group 1-41,text,false,"Test failed: code expected to equal /
+
+****** received  : 20[[[1]]]
+
+****** comparison: 20[[[0]]]
+
+/",794,263,6,6,https://fakestoreapi.com/auth/login,805,0,323
+1797122248173,765,HTTP Request,201,Created,Thread Group 1-42,text,false,"Test failed: code expected to equal /
+
+****** received  : 20[[[1]]]
+
+****** comparison: 20[[[0]]]
+
+/",796,269,5,5,https://fakestoreapi.com/auth/login,765,0,303
+1797122247768,1221,HTTP Request,400,Bad Request,Thread Group 1-40,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]00
+
+****** comparison: [[[2]]]00
+
+/",1963,266,5,5,https://fakestoreapi.com/auth/login,1220,0,858
+1797122248359,771,HTTP Request,201,Created,Thread Group 1-43,text,false,"Test failed: code expected to equal /
+
+****** received  : 20[[[1]]]
+
+****** comparison: 20[[[0]]]
+
+/",801,263,4,4,https://fakestoreapi.com/auth/login,771,0,295
+1797122248560,771,HTTP Request,201,Created,Thread Group 1-44,text,false,"Test failed: code expected to equal /
+
+****** received  : 20[[[1]]]
+
+****** comparison: 20[[[0]]]
+
+/",795,264,4,4,https://fakestoreapi.com/auth/login,771,0,301
+1797122248966,771,HTTP Request,201,Created,Thread Group 1-46,text,false,"Test failed: code expected to equal /
+
+****** received  : 20[[[1]]]
+
+****** comparison: 20[[[0]]]
+
+/",804,263,5,5,https://fakestoreapi.com/auth/login,771,0,301
+1797122249155,777,HTTP Request,201,Created,Thread Group 1-47,text,false,"Test failed: code expected to equal /
+
+****** received  : 20[[[1]]]
+
+****** comparison: 20[[[0]]]
+
+/",800,269,5,5,https://fakestoreapi.com/auth/login,777,0,299
+1797122248762,1209,HTTP Request,400,Bad Request,Thread Group 1-45,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]00
+
+****** comparison: [[[2]]]00
+
+/",1955,266,4,4,https://fakestoreapi.com/auth/login,1209,0,848
+1797122249357,764,HTTP Request,201,Created,Thread Group 1-48,text,false,"Test failed: code expected to equal /
+
+****** received  : 20[[[1]]]
+
+****** comparison: 20[[[0]]]
+
+/",797,263,3,3,https://fakestoreapi.com/auth/login,764,0,298
+1797122249553,783,HTTP Request,201,Created,Thread Group 1-49,text,false,"Test failed: code expected to equal /
+
+****** received  : 20[[[1]]]
+
+****** comparison: 20[[[0]]]
+
+/",799,264,2,2,https://fakestoreapi.com/auth/login,783,0,302
+1797122249753,704,HTTP Request,400,Bad Request,Thread Group 1-50,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]00
+
+****** comparison: [[[2]]]00
+
+/",1953,266,1,1,https://fakestoreapi.com/auth/login,703,0,325

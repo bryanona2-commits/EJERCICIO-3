@@ -1,0 +1,22 @@
+ANALISIS
+
+-Se evaluó el comportamiento del servicio mediante Apache JMeter, utilizando un archivo CSV para parametrizar las credenciales de los usuarios.
+
+-Se verificó el comportamiento del servicio frente a la carga configurada, considerando el tiempo de respuesta y el porcentaje de errores.
+
+CONCLUSIONES
+
+-Se determinó si el servicio logró soportar una carga de 20 TPS.
+-Se evaluó si los tiempos de respuesta cumplieron el límite de 1500 milisegundos.
+-Se verificó si el porcentaje de errores se mantuvo por debajo del 3%.
+-Se identificaron posibles problemas de rendimiento y disponibilidad.
+
+RESULTADO FINAL
+
+-No cumplio con los criterios de aceptación de acuerdo a la HU
+
+EJERCICIO RESUELTO
+
+- En la carpeta resultado esta el reporte de la prueba de carga
+- En la carpeta script esta el ejercicio en jmeter.
+
